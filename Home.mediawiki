@@ -8,11 +8,11 @@ I will be using this page to journal my progress through the Course of BCB420H1 
 Downloaded Docker Base Image File to get started with Docker. 
 All works fine until now!
 
-'''Links'''
-[[Insights]]
-[[Journal]]
-[[About Me]]
-[[Data Set]]
+<strong>Links</strong>
+<br> [[Insights]] </br>
+<br>[[Journal]] </br>
+<br>[[About Me]] </br>
+<br>[[Data Set]] </br>
 
 '''R Basics Quiz FeedBack and BioInformatics Basics'''
 
