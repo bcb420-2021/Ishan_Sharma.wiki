@@ -3,7 +3,7 @@
 Downloaded Docker Base Image File to get started with Docker. 
 All works fine until now!
 
-<h2>Basics</h2>
+<h2>Wiki Basics</h2>
 
 The text editing for MediaWiki is really flexible and has very interesting features. Some features that I'm hoping I will be using commonly
 for editing this wiki would be linking to pages like [[Home]]. For a quick reference to how this is done see [[https://bcb420-2021.github.io/General_course_prep/wiki.html]]. 
