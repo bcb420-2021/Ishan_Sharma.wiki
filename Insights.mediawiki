@@ -7,5 +7,10 @@
 *You can put formatting around a link. Example: ‘’[[Sandbox]]’’. </item>
 
 <br> <h2>R Basics </h2></br>
+To find packages to work with in R, use this [[https://bcb420-2021.github.io/R_basics/r-install.html#finding-packages]]
 
+<h3>Using Packages</h3>
+Using a package is slightly different in R than programming languages. There are 2 ways to use packages: 
+# <tt>package_name:: funcName("...")</tt> 
+#  <tt>library(packageName)</tt>
 <h2>R Basics quiz Feedback</h2>
