@@ -1,0 +1,1 @@
+Some insights I got in the duration of my project
