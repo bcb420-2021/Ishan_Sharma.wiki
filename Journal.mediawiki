@@ -11,6 +11,9 @@ for editing this wiki would be linking to pages like [[Home]]. For a quick refer
 <tt>I've also linked some code in the [[Insights]] page for common text formatting to use for editing this wiki. An interesting thing about editing in MediaWiki I that I can use HTML tags for formatting. For tags to use see [[https://meta.wikimedia.org/wiki/Help:HTML_in_wikitext]].
 </tt>
 <br> <h2>R Basics </h2></br>
+Going through R basics [[https://bcb420-2021.github.io/R_basics/r-install.html#task-1---install-r]] I feel that having using python in several courses before, R syntax is easy to get ahold of and having used matlab before, I'm able to visualize how computations in rows and columns work. 
+<br>'''Packages'''</br>
+I have put some useful information on package usage in the [[Insights]] section. The syntax for using pages is different from programming languages where  we generally use import statements. 
 
 <h2>R Basics quiz Feedback</h2>
 
