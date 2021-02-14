@@ -1,7 +1,11 @@
 <h2>Course Set Up</h2>
 
 <h2>Wiki Basics</h2>
+*Put text in a typewriter font (with '< tt>'). The same font is generally used for computer code.
 
+*Here’s a link to a page named [[Sandbox]]. You can even say [[Sandbox]]es.
+*You can put formatting around a link. Example: ‘’[[Sandbox]]’’. </item>
+*
 <br> <h2>R Basics </h2></br>
 
 <h2>R Basics quiz Feedback</h2>
