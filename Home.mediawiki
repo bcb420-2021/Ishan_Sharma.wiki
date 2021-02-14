@@ -5,11 +5,13 @@ I will be using this page to journal my progress through the Course of BCB420H1 
 
 
 
-<strong>Links</strong>
-<br> [[Insights]] </br>
-<br>[[Journal]] </br>
+<strong> Quick Links</strong>
 <br>[[About Me]] </br>
 <br>[[Data Set]] </br>
+<br> [[Insights]] </br>
+<br>[[Journal]] </br>
+
+
 
 '''R Basics Quiz FeedBack and BioInformatics Basics'''
 
