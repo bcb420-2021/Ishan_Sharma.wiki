@@ -4,10 +4,13 @@ Project Pathway for this dataset: Extract Gene list -> Perform pathway enrichmen
 
 Data Expression type: Bulk RNASeq expression data.
 
-#Start with Sample of interest
+#Start with Sample of interest. 
 #Extract RNA and do target enrichment
 #Amplify and other things
 #Sequence the data through sequencing machine
-#
+#Get Raw counts from aligning the FASTq file that sequencer produced
+# Normalise the data
 
+<h3> The Pipeline</h3>
+Find dataset -> Use HTSeq for raw counts -> use EdgeR to normalize the data
 
