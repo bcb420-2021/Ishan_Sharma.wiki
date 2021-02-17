@@ -13,4 +13,12 @@ To find packages to work with in R, use this [[https://bcb420-2021.github.io/R_b
 Using a package is slightly different in R than programming languages. There are 2 ways to use packages: 
 # <tt>package_name:: funcName("...")</tt> 
 #  <tt>library(packageName)</tt>
-<h2>R Basics quiz Feedback</h2>
+<h2>Making R Notebook</h2>
+<h2> Choosing the data set</h2>
+It would be best to choose a dataset or Bulk RNASEq analysis . Things to keep in mind for experiment design:
+# Keep number of samples at least 6. Higher the number, richer the analysis.
+# Sample prep, read depth and length. We are more focused on looking at identifying a general picture of genomes.
+# Singles Reads
+
+<h3> Quantification </h3>
+Work with HTSeq to get raw counts because we want to do normalization as a follow-up step rather than embedded into the data.
