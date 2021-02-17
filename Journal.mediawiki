@@ -20,6 +20,6 @@ I have put some useful information on package usage in the [[Insights]] section.
 <h2>Bio Informatics Basics</h2>
 
 <h2> Data Set </h2>
-Choosing expression data type: Micro array expressions are old whereas single cell RNAseq is new but requires heavy computational power. It would be best to work with Bulk RNASEq expression data. 
+Choosing expression data type: Micro array expressions are old whereas single cell RNAseq is new but requires heavy computational power. It would be best to work with Bulk RNASEq expression data. The general procedure which I'll be following for the data set cleanup is described in the [[Dataset]] section. I've also added the names of platforms to use, which seemed easier to work with according to the video lecture. 
 
-Process:
+
