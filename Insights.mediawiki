@@ -22,3 +22,4 @@ It would be best to choose a dataset or Bulk RNASEq analysis . Things to keep in
 
 <h3> Quantification </h3>
 Work with HTSeq to get raw counts because we want to do normalization as a follow-up step rather than embedded into the data.
+Use EdgeR for the normalization step as it supports both differential equation and normalized analysis.
