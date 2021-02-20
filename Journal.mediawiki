@@ -22,4 +22,5 @@ I have put some useful information on package usage in the [[Insights]] section.
 <h2> Data Set </h2>
 Choosing expression data type: Micro array expressions are old whereas single cell RNAseq is new but requires heavy computational power. It would be best to work with Bulk RNASEq expression data. The general procedure which I'll be following for the data set cleanup is described in the [[Data set]] section. I've also added the names of platforms to use in the [[Insights]] section, which seemed easier to work with according to the video lecture. 
 
+Finding Expressions data: It took me over 24 hours to get the metadata package installed, I have now begun to navigate through it to find a dataset I want to work on. There were some minor errors (for example me not noticing that I forgot to load the metadata packagee through a library() call to invoke the getSQLite function) but most of the time was spent on waiting for downloads and clearing out space, all works well now. 
 
