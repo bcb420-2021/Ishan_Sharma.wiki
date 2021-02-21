@@ -25,6 +25,7 @@ Choosing expression data type: Micro array expressions are old whereas single ce
 Finding Expressions data: It took me over 24 hours to get the metadata package installed, I have now begun to navigate through it to find a dataset I want to work on. There were some minor errors (for example me not noticing that I forgot to load the metadata packagee through a library() call to invoke the getSQLite function) but most of the time was spent on waiting for downloads and clearing out space, all works well now. 
 
 <h3> DataSet for the Semester </h3>
-After going through several SQLite queries on the GEOmetadb package, I was able to produce a list of queries which were recent (last 10 years), of interesting topics, worked with human tissues and had good coverage. I selected [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155700 GSE155700] Different RNA profiles in plasma derived small and large extracellular vesicles of Neurodegenerative diseases patients.
+After going through several SQLite queries on the GEOmetadb package, I was able to produce a list of queries which were recent (last 10 years), of interesting topics, worked with human tissues and had good coverage. <s>I selected [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155700 GSE155700] Different RNA profiles in plasma derived small and large extracellular vesicles of Neurodegenerative diseases patients.</s> I looked through other datasets which would be easier to work with as this one might get too complicated in my analysis. 
+I've changed my dataset to [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154583 GSE154583] Comprehensive analyses of B cell compartments across the human body reveal novel subsets and a gut resident memory phenotype
 
 
