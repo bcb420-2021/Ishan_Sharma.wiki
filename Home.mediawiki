@@ -7,7 +7,7 @@ I will be using this page to journal my progress through the Course of BCB420H1 
 
 <strong> Quick Links</strong>
 <br>[[About Me]] </br>
-<br>[[Data Set]] </br>
+<br>[[Assignment 1]] </br>
 <br> [[Insights]] </br>
 <br>[[Journal]] </br>
 
