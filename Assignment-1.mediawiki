@@ -34,5 +34,5 @@ The dataset I've chosen to work with in this course is: Comprehensive analyses o
 
 I have prepared  DGE list of normalized counts of gene expressions in the experiment. Some plots are included in the assignment submission to understand the data. 
 
-<h3> identifier mapping </h3> 
+<h3> Identifier mapping </h3> 
 The supplementary files contained gene expressions already mapped to their HUGO symbols, thus there was no need to install biomaRt for identifier mapping. The normalized counts are now ready for Differential gene analysis.
