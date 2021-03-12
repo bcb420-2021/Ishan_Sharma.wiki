@@ -7,7 +7,7 @@ Data Expression type: Bulk RNASeq expression data.
 #Amplify and other things
 #Sequence the data through sequencing machine
 #Get Raw counts from aligning the FASTq file that sequencer produced
-# Normalise the data
+#Normalise the data
 
 <h2> Data Set </h2>
 Choosing expression data type: Micro array expressions are old whereas single cell RNAseq is new but requires heavy computational power. It would be best to work with Bulk RNASEq expression data. The general procedure which I'll be following for the data set cleanup is described in the [[Data set]] section. I've also added the names of platforms to use in the [[Insights]] section, which seemed easier to work with according to the video lecture. 
