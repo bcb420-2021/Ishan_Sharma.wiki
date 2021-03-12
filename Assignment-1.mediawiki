@@ -4,7 +4,7 @@ Data Expression type: Bulk RNASeq expression data.
 
 *Start with Sample of interest. 
 *Extract RNA and do target enrichment
-*Amplify and other things
+*Amplify and clean
 *Sequence the data through sequencing machine
 *Get Raw counts from aligning the FASTq file that sequencer produced
 *Normalise the data
