@@ -1,0 +1,6 @@
+<h2> Pre requisites from assignment 1 </h2>
+The experiment design I created in assignment 1 worked well however it had the potential to be developed further so as to allow for variability in my data. I believe this would enrich the analysis allowing for more accurate results. So I have added sample from replicates of both donors. The changes from initial design are as follows:
+
+ We are still looking at the difference between expressions of MBC and naive cell types taken from donor's spleen tissue. The simpler design contained only 8 samples, 4 for each cell type and from only one donor. The extended design now has samples from 4 donors, increasing the sample space to 27 samples. 
+
+This also helped me solve an error while using extended bayes because the degrees of freedom weren't matching.
