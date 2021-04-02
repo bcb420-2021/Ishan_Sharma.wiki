@@ -47,5 +47,27 @@ I have prepared DGE list of normalized counts of gene expressions in the experim
 Identifier mapping
 The supplementary files contained gene expressions already mapped to their HUGO symbols, thus there was no need to install biomaRt for identifier mapping. The normalized counts are now ready for Differential gene analysis.
 
+<br><h2> Assignment 2 </h2> </br>
+
+
+<h3> Pre requisites from assignment 1 </h3>
+
+The experiment design I created in assignment 1 worked well however it had the potential to be developed further.  allow for variability in my data. I believe this would enrich the analysis allowing for more accurate results. So I have added samples from replicates of all the donors. The changes from initial design are as follows
+
+We are still looking at the difference between expressions of MBC and naive cell types taken from donor's spleen tissue. The simpler design contained only 8 samples, 4 for each cell type and from only one donor. The extended design now has samples from 4 donors, increasing the sample space to 27 samples. 
+
+This also helped me solve an error while using extended bayes because the degrees of freedom weren't matching for my model design. Additionally I tidied up the data so that the sample names are now formatted in a much more understandable way. The images below show the difference between the two.
+<h4> Before </h4>
+[[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/Screen%20Shot%202021-03-22%20at%204.20.49%20PM.png]]
+<h4> After </h4>
+[[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/Screen%20Shot%202021-03-22%20at%204.21.08%20PM.png]]
+
+
+<h3> Introduction to the dataset </h3>
+The dataset I had chosen to work with in assignment 1 is titled Comprehensive analyses of B cell compartments across the human body reveal novel subsets and a gut resident memory phenotype. It can be found at https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154583. For more information on what was achieved in assignment 1 see [[Assignment 1]]. The dataset was last updated in December 2020. 
+We already have our data cleaned up, normalized, and ready for constructing differential gene expression in file ncmatrix.txt. The gene ids are HGNC symbols. 
+
+<h3> DGE construction </h3>
+I have made two models, one which only considers cell types as variables and the other considers both cell type and donor variability. I chose to focus on CD69 gene signatures in my analysis, following the hypothesis of the dataset. I made the differentials using Limma for both the models and there are several plots included which compare the differences between the two. I used the 0.05 as a threshold for p values to filter out genes of interest. Since the numbers are in thousands I have decreased the value to 0.01 to make the heatmap even cleaner. The quasilikeli method gives a much cleaner heat map.
 
 
