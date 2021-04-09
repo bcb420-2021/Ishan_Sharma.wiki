@@ -15,7 +15,6 @@ Going through R basics [[https://bcb420-2021.github.io/R_basics/r-install.html#t
 <br>'''Packages'''</br>
 I have put some useful information on package usage in the [[Insights]] section. The syntax for using pages is different from programming languages where  we generally use import statements. 
 
-<br><h2> Assignment 1 </h2></br>
 Project Pathway for this dataset: Extract Gene list -> Perform pathway enrichment analysis -> Visualize data -> Interpret results.
 
 Data Expression type: Bulk RNASeq expression data.
@@ -47,10 +46,9 @@ I have prepared DGE list of normalized counts of gene expressions in the experim
 Identifier mapping
 The supplementary files contained gene expressions already mapped to their HUGO symbols, thus there was no need to install biomaRt for identifier mapping. The normalized counts are now ready for Differential gene analysis.
 
-<br><h2> Assignment 2 </h2> </br>
 
 
-<h3> Pre requisites from assignment 1 </h3>
+<h2> Pre requisites from assignment 1 </h2>
 
 The experiment design I created in assignment 1 worked well however it had the potential to be developed further.  allow for variability in my data. I believe this would enrich the analysis allowing for more accurate results. So I have added samples from replicates of all the donors. The changes from initial design are as follows
 
@@ -63,11 +61,60 @@ This also helped me solve an error while using extended bayes because the degree
 [[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/Screen%20Shot%202021-03-22%20at%204.21.08%20PM.png]]
 
 
-<h3> Introduction to the dataset </h3>
+<h2> Introduction to the dataset </h2>
 The dataset I had chosen to work with in assignment 1 is titled Comprehensive analyses of B cell compartments across the human body reveal novel subsets and a gut resident memory phenotype. It can be found at https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154583. For more information on what was achieved in assignment 1 see [[Assignment 1]]. The dataset was last updated in December 2020. 
 We already have our data cleaned up, normalized, and ready for constructing differential gene expression in file ncmatrix.txt. The gene ids are HGNC symbols. 
 
-<h3> DGE construction </h3>
+<h2> DGE construction </h2>
 I have made two models, one which only considers cell types as variables and the other considers both cell type and donor variability. I chose to focus on CD69 gene signatures in my analysis, following the hypothesis of the dataset. I made the differentials using Limma for both the models and there are several plots included which compare the differences between the two. I used the 0.05 as a threshold for p values to filter out genes of interest. Since the numbers are in thousands I have decreased the value to 0.01 to make the heatmap even cleaner. The quasilikeli method gives a much cleaner heat map.
+
+<h2> Thresholded List Analysis</h2>
+<h3> ORA From Assignment 2 </h3>
+In the last assignment we had started working with thresholded analysis. I had saved 3 tables to files - unregulated genes, downregulated genes and ranked_list. From this I manipulated the format of the file so that we can create a rank file. 
+
+For the ORA I used g:profiler witht he following annotation resources:
+REAC – annotations: BioMart
+classes: 2020-12-15 
+WP – 20201210
+
+The results were as follows:
+The threshold balue is 0.01 with a max term size of 10000.  
+
+Upregulted genes:
+
+Go results: 99 genesets.
+
+Reactome results: 27genesets 
+
+Wikipathways results: 6 genesets 
+
+Downregulted genes:
+
+Go results: 143 genesets 
+
+Reactome results: 50 genesets 
+
+Wikipathways results: 4 genesets 
+<h3> GSEA </h3>
+I initially started with the enrichment protocol notebook provided to use, however the system connection with java was taking a lot of computing resources so I switched to manually performing the analysis on the Desktop application for GSE v_4.1.0. 
+I downloaded the Bader lab genesets to use at the dataset in my preranked analysis on GSEA. The geneset is available here [["http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"]]. This file is saved as "gmt_file" in the data folder. 
+
+I used the rank file I had created in Assignment 2 for enrichment and here is the summary of the results from the preranked analysis. 
+[[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/gseasummary.png]]
+
+<h3> Cytoscape </h3>
+Despite the ease in data analysis the Cytoscape desktop application provides, it crashed a lot of times on my computer. This may be because of unresolved bugs in the new version. I initially tried to use Cytoscape using R. However I encountered an error in using cytoscapPing() within my computer.  The error log was as follows:
+> cytoscapePing()
+Oh no! I can't find Cytoscape. RCy3 can not continue!
+Please check that Cytoscape is running, CyREST is installed and your base.url parameter is correct.
+Error: Failed to connect to localhost port 1234: Connection refused
+
+After several failed attempts in resolving the above error, I proceeded to use Cytoscape from the desktop to create a network. I used the installed applications within Cytoscape like Enrichment App and AutoAnnotate to construct a meaningful network to explain my data. Here is a look at the initial network. To reduce the clutter in the network, I applied some filters to the network and reduced the number of nodes. 
+
+[[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/n2autofil.png]]
+
+
+Following this I used the Collapse All feature in the AutoAnnotate application to condense the network: 
+[[https://github.com/bcb420-2021/Ishan_Sharma/blob/main/img/n4.png]]
 
 
